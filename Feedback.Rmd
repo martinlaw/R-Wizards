@@ -1,0 +1,56 @@
+---
+title: "Feedback from R U Ready"
+author: "Hannah, Alex, and Salwa"
+date: "2026-12-11"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## R Wizards Feedback
+
+Congrats on completing your team activity!!
+
+**For Question 1:**
+
+- Areas for improvement
+
+  - Could have combined the data sets into one larger data set to analyze more effectively.
+
+  - Needed to convert mental, physical, and belief as factors.
+
+  - At the end, you use the "head" function for healthdata. It's a helpful function to look at what is in the data set, but I think it could have been more helpful if used prior to running the regression.
+
+  - I think we were supposed to use R Markdown, but you used just an R script.
+
+  Areas you did well on:
+
+  - You created a binomial regression of belief against mental and physical health (YAY!) which sometime answers the question.
+
+  - Useful functions you used: exp, confint, summary
+
+**For Question 2:**
+
+- Areas for improvement:
+
+  - Same comment as Question 1 where I think you should have used R Markdown instead of just a regular R script.
+
+  - Needed to convert MH to numeric for the histogram.
+
+- Areas you did well on:
+
+  - Nice visualization with histograms, but as you mentioned there is a limitation with x-continuous axis. Finding another way to visualize would have been helpful.
+
+  - Really nice job on commenting and explaining what you were doing (overall throughout all questions!)
+
+  - everything ran pretty well on our end once we had loaded our data set.
+
+**For Question 3:**
+
+- Feedback:
+
+  - Not sure if you fully answered the question, but you made it to question 3 so nice job!
+
+  - Good summary but could go further to analyze how representative your sample was in comparison to the population.
