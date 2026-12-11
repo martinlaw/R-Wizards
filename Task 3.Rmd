@@ -18,7 +18,7 @@ Use datasets A.xlsx, B.xlsx, P.xlsx, SouthEast.xlsx, TEAM-DATA, POP.rds
 ```{r}
 library(openxlsx)
 
-TEAM_DATA <- read.csv("Wizards_data.csv")
+TEAM_DATA <- read.csv("region_z.csv")
 
 A <- read.xlsx("A.xlsx")
 B <- read.xlsx("B.xlsx")
