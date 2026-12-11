@@ -1,7 +1,7 @@
 install.packages("openxlsx")
 library(openxlsx)
 
-team.data <- read.csv("Wizards_data.csv")
+team.data <- read.csv("region_z.csv")
 
 a.data <- read.xlsx("A.xlsx")
 b.data <- read.xlsx("B.xlsx")
@@ -14,10 +14,16 @@ View(b.data)
 View(p.data)
 View(south.data)
 
-#assess mental health in each cohort
+#Assess mental health in each cohort
+
+#need to add a line to convert MH to numeric. 
+a.dataMH <- factor(a.data$MH, levels= c("N","Y"))
+a.dataMH <- as.numeric(a.dataMH)
+
 #a data
-hist(a.data$MH)
-as.numeric(a.data$MH)
+hist(a.dataMH) #x is not numeric for R U Ready Team. need to add a line to convert. 
+    #PEERFEEDBACK is histogram an effective way of showing the data? would be helpful to have on x-axis either 1 or 2. 
+
 #converting mental health data to dummy binomial variables
 a.data$MH <- ifelse(a.data$MH=="Y",1, 0) #1 if yes to mental health, 0 otherwise
 
@@ -26,6 +32,7 @@ hist(a.data$MH,
     ylim = c(0,50),
      main = "a data mental health frequencies", 
      xlab = "no mental health issues vs mental health issues")
+   #PEER FEEDBACK: nice labels !
 
 #ideally should be binary and x axis not be continuous
 
